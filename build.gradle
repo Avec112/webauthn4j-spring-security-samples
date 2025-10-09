@@ -22,7 +22,7 @@ buildscript {
         asciidoctorGradleVersion = "4.0.3"
 
         //Libraries
-        webauthn4jVersion = '0.29.0-SNAPSHOT'
+        webauthn4jVersion = '0.29.7.RELEASE'
         springSecurityVersion = '6.0.2'
         hibernateValidatorVersion = '8.0.1.Final'
         thymeleafVersion = '3.0.4.RELEASE'
@@ -39,7 +39,7 @@ buildscript {
         webDriverManagerVersion = '5.9.2'
         // To use WebAuthn WebDriver extension, alpha release is used here.
         // When stable version is released, and Spring Boot BOM includes it, this need to be removed.
-        seleniumVersion = '4.25.0'
+        seleniumVersion = '4.36.0'
 
     }
 
